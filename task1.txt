@@ -1,0 +1,110 @@
+1. What is Semantic HTML?
+
+Semantic HTML uses meaningful tags that describe the content they contain.
+
+Examples: <header>, <nav>, <section>, <article>, <footer>
+
+Benefits:
+
+Better accessibility
+Improved SEO
+Easier code readability
+
+
+2.How does CSS Flexbox differ from Grid?
+| Flexbox                  | Grid                                     |
+| ------------------------ | ---------------------------------------- |
+| One-dimensional layout   | Two-dimensional layout                   |
+| Works in rows or columns | Works in rows and columns simultaneously |
+| Best for components      | Best for page layouts                    |
+Example:
+
+Flexbox: Navigation bar
+Grid: Complete webpage layout
+
+3.What are Media Queries?
+
+Media queries allow different CSS styles based on screen size or device type.
+@media (max-width: 768px) {
+    body {
+        background-color: lightblue;
+    }
+}
+4.How do you make a website responsive?
+
+Methods:
+
+Use flexible layouts (Flexbox/Grid)
+Use media queries
+Use relative units (%, em, rem, vw)
+Make images responsive
+img {
+    max-width: 100%;
+    height: auto;
+}
+5.Explain the Box Model.
+
+Every HTML element consists of:
+Content → Padding → Border → Margin
+
+6.What is the difference between Classes and IDs in CSS?
+Class	                                    ID
+Reusable	                           Unique
+Defined with .	                         Defined with #
+Can be used on multiple elements	Used on one element
+
+Example:
+.highlight {
+    color: blue;
+}
+
+#header {
+    background: black;
+}
+7.How can you optimize CSS for performance?
+Remove unused CSS
+Minify CSS files
+Use external stylesheets
+Avoid excessive nesting
+Use efficient selectors
+Combine CSS files when possible
+
+Example:
+.btn { color:red; }
+better then
+div.container ul li a.btn { color:red; }
+
+8.What is the difference between Relative and Absolute Positioning?
+
+Relative Positioning
+
+Moves element relative to its normal position.
+position: relative;
+left: 20px;
+
+Absolute Positioning
+
+Removes element from normal document flow.
+Positioned relative to nearest positioned parent.
+position: absolute;
+top: 10px;
+left: 20px;
+
+9. How does the z-index property work?
+
+z-index controls the stacking order of overlapping elements.
+
+Higher value appears on top.
+.box1 {
+    z-index: 1;
+}
+
+.box2 {
+    z-index: 10;
+}
+
+10. What is the difference between Padding and Margin?
+Padding	                          Margin
+Space inside border	        Space outside border
+Increases element size	        Creates distance from other elements
+Background color applies	Background color does not apply
